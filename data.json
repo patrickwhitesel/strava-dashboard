@@ -1,18 +1,16 @@
 {
-  "generated_at": "2026-11-29T21:09:21.504228Z",
-  "total_distance_mi": 2338.2,
-  "total_elev_ft": 121627,
-  "total_moving_hr": 164.9,
-  "activity_count": 121,
+  "generated_at": "2026-12-01T03:34:23.635827Z",
+  "total_distance_mi": 2355.5,
+  "total_elev_ft": 122349,
+  "total_moving_hr": 165.3,
+  "activity_count": 120,
   "sport_counts": {
-    "Ride": 95,
-    "Run": 1,
+    "Ride": 94,
     "Walk": 10,
     "Hike": 9,
-    "VirtualRide": 6
+    "VirtualRide": 7
   },
   "week_labels": [
-    "Jul 6",
     "Jul 13",
     "Jul 20",
     "Jul 27",
@@ -32,11 +30,11 @@
     "Nov 2",
     "Nov 9",
     "Nov 16",
-    "Nov 23"
+    "Nov 23",
+    "Nov 30"
   ],
   "week_distances": [
-    3.9,
-    75.2,
+    72.1,
     104.3,
     130.7,
     136.0,
@@ -55,7 +53,8 @@
     148.9,
     130.1,
     83.9,
-    112.3
+    112.3,
+    24.3
   ],
   "top_climbs": [
     {
@@ -96,8 +95,6 @@
     }
   ],
   "elevation_series": [
-    82,
-    39,
     1047,
     3192,
     1217,
@@ -216,9 +213,18 @@
     213,
     1214,
     2218,
-    23
+    23,
+    843
   ],
   "recent_rides": [
+    {
+      "name": "Zwift - Sugar Cookie in Watopia",
+      "type": "VirtualRide",
+      "date": "2026-11-30",
+      "distance_mi": 24.3,
+      "elev_ft": 843,
+      "moving_min": 79
+    },
     {
       "name": "Lunch Hike",
       "type": "Hike",
@@ -290,14 +296,6 @@
       "distance_mi": 0.7,
       "elev_ft": 157,
       "moving_min": 18
-    },
-    {
-      "name": "Zwift - Pacer Group Ride with Betty",
-      "type": "VirtualRide",
-      "date": "2026-11-20",
-      "distance_mi": 22.1,
-      "elev_ft": 535,
-      "moving_min": 62
     }
   ]
 }
