@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T03:34:23.635827Z",
-  "total_distance_mi": 2355.5,
-  "total_elev_ft": 122349,
-  "total_moving_hr": 165.3,
-  "activity_count": 120,
+  "generated_at": "2026-12-02T11:34:48.054294Z",
+  "total_distance_mi": 2364.2,
+  "total_elev_ft": 122461,
+  "total_moving_hr": 165.8,
+  "activity_count": 121,
   "sport_counts": {
-    "Ride": 94,
+    "Ride": 95,
     "Walk": 10,
     "Hike": 9,
     "VirtualRide": 7
@@ -54,7 +54,7 @@
     130.1,
     83.9,
     112.3,
-    24.3
+    33.0
   ],
   "top_climbs": [
     {
@@ -214,9 +214,18 @@
     1214,
     2218,
     23,
-    843
+    843,
+    112
   ],
   "recent_rides": [
+    {
+      "name": "Morning Ride",
+      "type": "Ride",
+      "date": "2026-12-01",
+      "distance_mi": 8.7,
+      "elev_ft": 112,
+      "moving_min": 35
+    },
     {
       "name": "Zwift - Sugar Cookie in Watopia",
       "type": "VirtualRide",
@@ -288,14 +297,6 @@
       "distance_mi": 2.0,
       "elev_ft": 434,
       "moving_min": 64
-    },
-    {
-      "name": "Morning Hike",
-      "type": "Hike",
-      "date": "2026-11-22",
-      "distance_mi": 0.7,
-      "elev_ft": 157,
-      "moving_min": 18
     }
   ]
 }
