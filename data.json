@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T15:37:00.426621Z",
-  "total_distance_mi": 2364.8,
-  "total_elev_ft": 122369,
-  "total_moving_hr": 165.7,
+  "generated_at": "2026-12-04T21:22:28.674098Z",
+  "total_distance_mi": 2370.3,
+  "total_elev_ft": 120115,
+  "total_moving_hr": 165.0,
   "activity_count": 121,
   "sport_counts": {
-    "Ride": 94,
+    "Ride": 93,
     "Walk": 10,
     "Hike": 9,
-    "VirtualRide": 8
+    "VirtualRide": 9
   },
   "week_labels": [
     "Jul 13",
@@ -34,7 +34,7 @@
     "Nov 30"
   ],
   "week_distances": [
-    51.2,
+    30.5,
     104.3,
     130.7,
     136.0,
@@ -54,7 +54,7 @@
     130.1,
     83.9,
     112.3,
-    54.5
+    80.7
   ],
   "top_climbs": [
     {
@@ -88,14 +88,13 @@
       "distance_mi": 44.2
     },
     {
-      "name": "Showing Adrien Around",
-      "date": "2026-07-16",
-      "elev_ft": 3192,
-      "distance_mi": 20.7
+      "name": "Afternoon Ride",
+      "date": "2026-07-22",
+      "elev_ft": 3127,
+      "distance_mi": 32.9
     }
   ],
   "elevation_series": [
-    3192,
     1217,
     961,
     3127,
@@ -215,9 +214,18 @@
     23,
     843,
     112,
-    955
+    955,
+    938
   ],
   "recent_rides": [
+    {
+      "name": "Zwift - Coast Crusher in Watopia",
+      "type": "VirtualRide",
+      "date": "2026-12-04",
+      "distance_mi": 26.2,
+      "elev_ft": 938,
+      "moving_min": 77
+    },
     {
       "name": "Zwift - Road to Ruins in Watopia",
       "type": "VirtualRide",
@@ -289,14 +297,6 @@
       "distance_mi": 0.0,
       "elev_ft": 0,
       "moving_min": 3
-    },
-    {
-      "name": "Afternoon Hike",
-      "type": "Hike",
-      "date": "2026-11-24",
-      "distance_mi": 3.8,
-      "elev_ft": 1066,
-      "moving_min": 112
     }
   ]
 }
