@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T21:08:50.122505Z",
-  "total_distance_mi": 2339.8,
-  "total_elev_ft": 118898,
-  "total_moving_hr": 163.2,
-  "activity_count": 120,
+  "generated_at": "2026-12-06T21:05:12.135008Z",
+  "total_distance_mi": 2387.4,
+  "total_elev_ft": 124236,
+  "total_moving_hr": 167.4,
+  "activity_count": 121,
   "sport_counts": {
-    "Ride": 92,
+    "Ride": 93,
     "Walk": 10,
     "Hike": 9,
     "VirtualRide": 9
@@ -52,7 +52,7 @@
     130.1,
     83.9,
     112.3,
-    80.7
+    128.3
   ],
   "top_climbs": [
     {
@@ -74,6 +74,12 @@
       "distance_mi": 66.3
     },
     {
+      "name": "Marin Headlands Gravel",
+      "date": "2026-12-05",
+      "elev_ft": 5338,
+      "distance_mi": 47.6
+    },
+    {
       "name": "Morning Ride",
       "date": "2026-07-25",
       "elev_ft": 3711,
@@ -84,12 +90,6 @@
       "date": "2026-11-07",
       "elev_ft": 3543,
       "distance_mi": 44.2
-    },
-    {
-      "name": "Afternoon Ride",
-      "date": "2026-07-22",
-      "elev_ft": 3127,
-      "distance_mi": 32.9
     }
   ],
   "elevation_series": [
@@ -212,9 +212,18 @@
     843,
     112,
     955,
-    938
+    938,
+    5338
   ],
   "recent_rides": [
+    {
+      "name": "Marin Headlands Gravel",
+      "type": "Ride",
+      "date": "2026-12-05",
+      "distance_mi": 47.6,
+      "elev_ft": 5338,
+      "moving_min": 252
+    },
     {
       "name": "Zwift - Coast Crusher in Watopia",
       "type": "VirtualRide",
@@ -286,14 +295,6 @@
       "distance_mi": 24.5,
       "elev_ft": 850,
       "moving_min": 84
-    },
-    {
-      "name": "Morning Ride",
-      "type": "Ride",
-      "date": "2026-11-26",
-      "distance_mi": 0.0,
-      "elev_ft": 0,
-      "moving_min": 3
     }
   ]
 }
