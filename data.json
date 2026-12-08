@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T21:05:12.135008Z",
-  "total_distance_mi": 2387.4,
-  "total_elev_ft": 124236,
-  "total_moving_hr": 167.4,
-  "activity_count": 121,
+  "generated_at": "2026-12-08T02:47:19.435236Z",
+  "total_distance_mi": 2367.2,
+  "total_elev_ft": 123275,
+  "total_moving_hr": 166.2,
+  "activity_count": 120,
   "sport_counts": {
-    "Ride": 93,
+    "Ride": 92,
     "Walk": 10,
     "Hike": 9,
     "VirtualRide": 9
@@ -33,7 +33,7 @@
     "Nov 30"
   ],
   "week_distances": [
-    104.3,
+    84.1,
     130.7,
     136.0,
     125.5,
@@ -93,7 +93,6 @@
     }
   ],
   "elevation_series": [
-    961,
     3127,
     36,
     3711,
