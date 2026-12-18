@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T18:12:56.910873Z",
-  "total_distance_mi": 2423.5,
-  "total_elev_ft": 124908,
-  "total_moving_hr": 169.2,
-  "activity_count": 122,
+  "generated_at": "2026-12-18T17:58:49.162900Z",
+  "total_distance_mi": 2407.0,
+  "total_elev_ft": 123027,
+  "total_moving_hr": 168.4,
+  "activity_count": 121,
   "sport_counts": {
-    "Ride": 94,
+    "Ride": 93,
     "Walk": 9,
     "Hike": 9,
     "VirtualRide": 10
@@ -34,7 +34,7 @@
     "Dec 14"
   ],
   "week_distances": [
-    108.5,
+    60.6,
     136.0,
     125.5,
     152.7,
@@ -54,7 +54,7 @@
     112.3,
     128.3,
     152.6,
-    10.0
+    41.4
   ],
   "top_climbs": [
     {
@@ -95,8 +95,6 @@
     }
   ],
   "elevation_series": [
-    1280,
-    1178,
     1857,
     2047,
     98,
@@ -216,9 +214,18 @@
     4721,
     2648,
     16,
-    59
+    59,
+    577
   ],
   "recent_rides": [
+    {
+      "name": "Morning Ride",
+      "type": "Ride",
+      "date": "2026-12-17",
+      "distance_mi": 31.4,
+      "elev_ft": 577,
+      "moving_min": 120
+    },
     {
       "name": "Morning Ride",
       "type": "Ride",
@@ -290,14 +297,6 @@
       "distance_mi": 26.2,
       "elev_ft": 938,
       "moving_min": 77
-    },
-    {
-      "name": "Zwift - Road to Ruins in Watopia",
-      "type": "VirtualRide",
-      "date": "2026-12-02",
-      "distance_mi": 21.5,
-      "elev_ft": 955,
-      "moving_min": 73
     }
   ]
 }
