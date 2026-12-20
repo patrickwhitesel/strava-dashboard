@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T17:27:44.844149Z",
-  "total_distance_mi": 2368.5,
-  "total_elev_ft": 121242,
-  "total_moving_hr": 166.7,
-  "activity_count": 121,
+  "generated_at": "2026-12-20T17:36:37.510937Z",
+  "total_distance_mi": 2420.4,
+  "total_elev_ft": 123345,
+  "total_moving_hr": 169.4,
+  "activity_count": 122,
   "sport_counts": {
-    "Ride": 93,
+    "Ride": 94,
     "Walk": 9,
     "Hike": 9,
     "VirtualRide": 10
@@ -54,7 +54,7 @@
     112.3,
     128.3,
     152.6,
-    49.6
+    101.5
   ],
   "top_climbs": [
     {
@@ -215,9 +215,18 @@
     16,
     59,
     577,
-    72
+    72,
+    2103
   ],
   "recent_rides": [
+    {
+      "name": "Morning Ride",
+      "type": "Ride",
+      "date": "2026-12-19",
+      "distance_mi": 51.9,
+      "elev_ft": 2103,
+      "moving_min": 159
+    },
     {
       "name": "Morning Ride",
       "type": "Ride",
@@ -289,14 +298,6 @@
       "distance_mi": 28.6,
       "elev_ft": 1037,
       "moving_min": 80
-    },
-    {
-      "name": "Marin Headlands Gravel",
-      "type": "Ride",
-      "date": "2026-12-05",
-      "distance_mi": 47.6,
-      "elev_ft": 5338,
-      "moving_min": 252
     }
   ]
 }
