@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-12-20T17:36:37.510937Z",
-  "total_distance_mi": 2420.4,
-  "total_elev_ft": 123345,
-  "total_moving_hr": 169.4,
-  "activity_count": 122,
+  "generated_at": "2026-12-21T21:27:49.462985Z",
+  "total_distance_mi": 2408.2,
+  "total_elev_ft": 121627,
+  "total_moving_hr": 167.7,
+  "activity_count": 121,
   "sport_counts": {
-    "Ride": 94,
+    "Ride": 93,
     "Walk": 9,
     "Hike": 9,
     "VirtualRide": 10
   },
   "week_labels": [
-    "Jul 27",
     "Aug 3",
     "Aug 10",
     "Aug 17",
@@ -34,8 +33,7 @@
     "Dec 14"
   ],
   "week_distances": [
-    13.9,
-    136.0,
+    127.7,
     125.5,
     152.7,
     198.3,
@@ -54,7 +52,7 @@
     112.3,
     128.3,
     152.6,
-    101.5
+    111.5
   ],
   "top_climbs": [
     {
@@ -95,8 +93,6 @@
     }
   ],
   "elevation_series": [
-    2047,
-    98,
     354,
     213,
     1168,
@@ -216,9 +212,18 @@
     59,
     577,
     72,
-    2103
+    2103,
+    427
   ],
   "recent_rides": [
+    {
+      "name": "Afternoon Mountain Bike Ride",
+      "type": "Ride",
+      "date": "2026-12-20",
+      "distance_mi": 10.0,
+      "elev_ft": 427,
+      "moving_min": 61
+    },
     {
       "name": "Morning Ride",
       "type": "Ride",
@@ -290,14 +295,6 @@
       "distance_mi": 8.4,
       "elev_ft": 75,
       "moving_min": 36
-    },
-    {
-      "name": "Zwift - Pacer Group Ride with Maria",
-      "type": "VirtualRide",
-      "date": "2026-12-08",
-      "distance_mi": 28.6,
-      "elev_ft": 1037,
-      "moving_min": 80
     }
   ]
 }
