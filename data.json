@@ -1,14 +1,15 @@
 {
-  "generated_at": "2026-12-21T21:27:49.462985Z",
-  "total_distance_mi": 2408.2,
-  "total_elev_ft": 121627,
-  "total_moving_hr": 167.7,
-  "activity_count": 121,
+  "generated_at": "2026-12-22T19:48:50.250191Z",
+  "total_distance_mi": 2429.0,
+  "total_elev_ft": 122185,
+  "total_moving_hr": 169.2,
+  "activity_count": 122,
   "sport_counts": {
     "Ride": 93,
     "Walk": 9,
     "Hike": 9,
-    "VirtualRide": 10
+    "VirtualRide": 10,
+    "AlpineSki": 1
   },
   "week_labels": [
     "Aug 3",
@@ -30,7 +31,8 @@
     "Nov 23",
     "Nov 30",
     "Dec 7",
-    "Dec 14"
+    "Dec 14",
+    "Dec 21"
   ],
   "week_distances": [
     127.7,
@@ -52,7 +54,8 @@
     112.3,
     128.3,
     152.6,
-    111.5
+    111.5,
+    20.8
   ],
   "top_climbs": [
     {
@@ -213,9 +216,18 @@
     577,
     72,
     2103,
-    427
+    427,
+    558
   ],
   "recent_rides": [
+    {
+      "name": "Morning Alpine Ski",
+      "type": "AlpineSki",
+      "date": "2026-12-21",
+      "distance_mi": 20.8,
+      "elev_ft": 558,
+      "moving_min": 93
+    },
     {
       "name": "Afternoon Mountain Bike Ride",
       "type": "Ride",
@@ -287,14 +299,6 @@
       "distance_mi": 22.9,
       "elev_ft": 1004,
       "moving_min": 78
-    },
-    {
-      "name": "Morning Ride",
-      "type": "Ride",
-      "date": "2026-12-09",
-      "distance_mi": 8.4,
-      "elev_ft": 75,
-      "moving_min": 36
     }
   ]
 }
