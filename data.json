@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T18:20:43.678546Z",
-  "total_distance_mi": 2345.2,
-  "total_elev_ft": 120149,
-  "total_moving_hr": 165.8,
-  "activity_count": 120,
+  "generated_at": "2026-12-28T23:11:55.044481Z",
+  "total_distance_mi": 2384.7,
+  "total_elev_ft": 123430,
+  "total_moving_hr": 168.6,
+  "activity_count": 121,
   "sport_counts": {
-    "Ride": 89,
+    "Ride": 90,
     "Walk": 10,
     "Hike": 9,
     "VirtualRide": 11,
@@ -53,7 +53,7 @@
     128.3,
     152.6,
     111.5,
-    64.7
+    104.2
   ],
   "top_climbs": [
     {
@@ -213,9 +213,18 @@
     427,
     558,
     30,
-    1647
+    1647,
+    3281
   ],
   "recent_rides": [
+    {
+      "name": "HMB to Home",
+      "type": "Ride",
+      "date": "2026-12-27",
+      "distance_mi": 39.5,
+      "elev_ft": 3281,
+      "moving_min": 162
+    },
     {
       "name": "Zwift - Pacer Group Ride with Maria",
       "type": "VirtualRide",
@@ -287,14 +296,6 @@
       "distance_mi": 1.5,
       "elev_ft": 16,
       "moving_min": 45
-    },
-    {
-      "name": "Morning Ride",
-      "type": "Ride",
-      "date": "2026-12-13",
-      "distance_mi": 39.0,
-      "elev_ft": 2648,
-      "moving_min": 151
     }
   ]
 }
