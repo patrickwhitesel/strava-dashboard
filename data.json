@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T20:37:55.076321Z",
-  "total_distance_mi": 2368.6,
-  "total_elev_ft": 122859,
-  "total_moving_hr": 167.2,
+  "generated_at": "2026-12-30T23:49:12.774384Z",
+  "total_distance_mi": 2345.7,
+  "total_elev_ft": 122872,
+  "total_moving_hr": 166.0,
   "activity_count": 119,
   "sport_counts": {
-    "Ride": 88,
+    "Ride": 87,
     "Walk": 10,
     "Hike": 9,
-    "VirtualRide": 11,
+    "VirtualRide": 12,
     "AlpineSki": 1
   },
   "week_labels": [
@@ -31,10 +31,11 @@
     "Nov 30",
     "Dec 7",
     "Dec 14",
-    "Dec 21"
+    "Dec 21",
+    "Dec 28"
   ],
   "week_distances": [
-    109.4,
+    66.3,
     152.7,
     198.3,
     90.1,
@@ -53,7 +54,8 @@
     128.3,
     152.6,
     111.5,
-    104.2
+    104.2,
+    20.2
   ],
   "top_climbs": [
     {
@@ -94,7 +96,6 @@
     }
   ],
   "elevation_series": [
-    331,
     266,
     384,
     1358,
@@ -212,9 +213,18 @@
     558,
     30,
     1647,
-    3281
+    3281,
+    344
   ],
   "recent_rides": [
+    {
+      "name": "Zwift - Watopia's Waistband in Watopia",
+      "type": "VirtualRide",
+      "date": "2026-12-29",
+      "distance_mi": 20.2,
+      "elev_ft": 344,
+      "moving_min": 61
+    },
     {
       "name": "HMB to Home",
       "type": "Ride",
@@ -286,14 +296,6 @@
       "distance_mi": 8.5,
       "elev_ft": 59,
       "moving_min": 37
-    },
-    {
-      "name": "Evening Walk",
-      "type": "Walk",
-      "date": "2026-12-14",
-      "distance_mi": 1.5,
-      "elev_ft": 16,
-      "moving_min": 45
     }
   ]
 }
